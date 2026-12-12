@@ -1,0 +1,6 @@
+{
+  "name": "Biomech Atlas",
+  "description": "Animal-inspired biomechanical movement studio with adaptive interval circuits, tendon-safe progression, and interactive posture design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
